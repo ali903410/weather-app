@@ -1,0 +1,46 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  margin: 20px;
+  background-color: #f9f9f9;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  color:cadetblue;
+}
+
+#cityInput {
+    padding: 10px;
+    font-size: large;
+    border-radius: 20px;
+    border: 5 #dddddd3a;
+    width: 250px;
+    text-align: center;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+    box-shadow: 0 0 5px #dddddd3a;
+    border: 1px solid #dddddd3a;
+}
+
+#cityInput:hover{
+    cursor: pointer;
+    box-shadow: 0 0 10px #cccccc;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: large;
+    border-radius: 20px;
+    border: none;
+    background-color: cadetblue;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}

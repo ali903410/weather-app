@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تطبيق الطقس</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="weather">
+        <h2>تنبؤ الطقس<i class="fas fa-cloud-sun"></i></h2>
+
+      <input id="cityInput" type="text" placeholder="اكتب اسم المدينة">
+      <button onclick="getWeather()">عرض الطقس</button>
+
+      <div id="result"></div>
+    </div>
+  <script src="main.js" defer></script>
+</body>
+</html>
